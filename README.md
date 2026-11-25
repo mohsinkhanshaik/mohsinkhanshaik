@@ -161,7 +161,7 @@ Technology and automation experiments for fashion, e-commerce, branding, product
   <a href="https://mohsinkhanshaik.com/">
     <img src="https://img.shields.io/badge/Portfolio-Website-black?style=for-the-badge&logo=googlechrome" />
   </a>
-  <a href="https://www.linkedin.com/in/mohsin-khan-shaik-972817213/">
+  <a href="https://www.linkedin.com/in/mohsinkhanshaik/">
     <img src="https://img.shields.io/badge/LinkedIn-Mohsin_Khan_Shaik-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://www.instagram.com/mohsin_khan_shaik/">
