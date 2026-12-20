@@ -28,7 +28,7 @@ and released as open source. It runs entirely on your own computer — a local l
 with sources, computer control, image and video generation, a live world atlas, and long-term memory — with no cloud
 account and no cost.
 
-- ⭐ Code: [github.com/mohsinkhanshaik/HAYAT](https://github.com/mohsinkhanshaik/HAYAT) (AGPL-3.0, 693 tools, 13,279 automated tests)
+- ⭐ Code: [github.com/mohsinkhanshaik/HAYAT](https://github.com/mohsinkhanshaik/HAYAT) (AGPL-3.0, 693 tools, 13,308 automated tests)
 - 🤗 Models: [HAYAT-Qwen4-35B-A3B-Abliterated-GGUF](https://huggingface.co/Mohsinkhanshaik/HAYAT-Qwen4-35B-A3B-Abliterated-GGUF)
   (the brain setup installs) · [HAYAT-35B-A3B-Uncensored-GGUF](https://huggingface.co/Mohsinkhanshaik/HAYAT-35B-A3B-Uncensored-GGUF) ·
   [HAYAT-Open-4B](https://huggingface.co/Mohsinkhanshaik/HAYAT-Open-4B)
@@ -36,8 +36,11 @@ account and no cost.
 - 🛠️ Help build it: [roadmap](https://github.com/mohsinkhanshaik/HAYAT/blob/main/ROADMAP.md) ·
   [good first issues](https://github.com/mohsinkhanshaik/HAYAT/labels/good%20first%20issue)
 
-**Latest release: [HAYAT v1.4.1](https://github.com/mohsinkhanshaik/HAYAT/releases/tag/v1.4.1)** (19 December 2026)
+**Latest release: [HAYAT v1.5.0](https://github.com/mohsinkhanshaik/HAYAT/releases/tag/v1.5.0)** (19 December 2026)
 
+- 🔑 **v1.5.0:** job search with your own free keys for Jooble (the US and India), Adzuna and USAJOBS, with the
+  keys kept out of every log; HAYAT's own picture viewer and video keys in the chat; finding a layer in the atlas;
+  safer permission tiers; research that answers within its limits; and mind stages that say how far away they are.
 - 📻 **v1.4.1:** radio stations near any place with their frequencies, U.S. call signs and coverage, and listening to
   them in HAYAT; electricity access, Wi-Fi hotspots and masts, undersea cables and power lines; European seas,
   German rivers and radiation, tectonic plates, power plants, the rocks under a place and how far you can travel;
@@ -45,8 +48,6 @@ account and no cost.
 - 🌍 **v1.4.0:** typhoon warnings for every ocean, the aurora, tides, airport weather and 30 live transit networks;
   research explained in HAYAT's own words with every fact checked; code run before you see it; and a Stop that
   reaches every long task.
-- 🧠 **v1.3.0:** a new brain, Qwen4-35B-A3B, chosen by a measured championship, published on Hugging Face and
-  installed by setup.
 
 ---
 
